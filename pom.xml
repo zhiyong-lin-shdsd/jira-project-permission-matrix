@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <groupId>com.github.zhiyonglin.jira</groupId>
+    <artifactId>project-permission-matrix</artifactId>
+    <version>1.2.2</version>
+    <packaging>atlassian-plugin</packaging>
+
+    <name>Jira Project Permission Matrix</name>
+    <description>Displays project permission grants as a user/group matrix in project settings.</description>
+
+    <properties>
+        <jira.version>9.12.0</jira.version>
+        <amps.version>8.16.2</amps.version>
+        <atlassian.plugin.key>com.github.zhiyonglin.jira.project-permission-matrix</atlassian.plugin.key>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <maven.compiler.release>8</maven.compiler.release>
+    </properties>
+
+    <repositories>
+        <repository>
+            <id>atlassian-public</id>
+            <url>https://packages.atlassian.com/maven-public/</url>
+        </repository>
+        <repository>
+            <id>jenkins-releases</id>
+            <url>https://repo.jenkins-ci.org/releases/</url>
+        </repository>
+    </repositories>
+
+    <pluginRepositories>
+        <pluginRepository>
+            <id>atlassian-public</id>
+            <url>https://packages.atlassian.com/maven-public/</url>
+        </pluginRepository>
+    </pluginRepositories>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.atlassian.jira</groupId>
+            <artifactId>jira-api</artifactId>
+            <version>${jira.version}</version>
+            <scope>provided</scope>
+        </dependency>
+        <dependency>
+            <groupId>javax.servlet</groupId>
+            <artifactId>javax.servlet-api</artifactId>
+            <version>3.1.0</version>
+            <scope>provided</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>com.atlassian.maven.plugins</groupId>
+                <artifactId>jira-maven-plugin</artifactId>
+                <version>${amps.version}</version>
+                <extensions>true</extensions>
+                <configuration>
+                    <productVersion>${jira.version}</productVersion>
+                    <productDataVersion>${jira.version}</productDataVersion>
+                    <enableQuickReload>true</enableQuickReload>
+                    <instructions>
+                        <Atlassian-Plugin-Key>${atlassian.plugin.key}</Atlassian-Plugin-Key>
+                        <Import-Package>
+                            org.springframework.osgi.*;resolution:="optional",
+                            org.eclipse.gemini.blueprint.*;resolution:="optional",
+                            com.atlassian.application.api,
+                            com.atlassian.crowd.embedded.api,
+                            com.atlassian.jira.application,
+                            com.atlassian.jira.component,
+                            com.atlassian.jira.permission,
+                            com.atlassian.jira.plugin.webfragment.conditions,
+                            com.atlassian.jira.plugin.webfragment.model,
+                            com.atlassian.jira.project,
+                            com.atlassian.jira.scheme,
+                            com.atlassian.jira.security,
+                            com.atlassian.jira.security.groups,
+                            com.atlassian.jira.security.plugin,
+                            com.atlassian.jira.security.roles,
+                            com.atlassian.jira.user,
+                            com.atlassian.jira.user.util,
+                            com.atlassian.jira.util,
+                            com.atlassian.plugin.webresource,
+                            javax.servlet,
+                            javax.servlet.http,
+                            *
+                        </Import-Package>
+                        <Spring-Context>*</Spring-Context>
+                    </instructions>
+                </configuration>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-compiler-plugin</artifactId>
+                <version>3.11.0</version>
+                <configuration>
+                    <release>${maven.compiler.release}</release>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+</project>

@@ -1,0 +1,60 @@
+<repository lastmodified='20260717044418.999'>
+  <resource id='com.github.zhiyonglin.jira.project-permission-matrix/1.2.2' symbolicname='com.github.zhiyonglin.jira.project-permission-matrix' presentationname='Jira Project Permission Matrix' uri='project-permission-matrix-1.2.2.jar' version='1.2.2'>
+    <description>Displays project permission grants as a user/group matrix in project settings.</description>
+    <size>32012</size>
+    <capability name='bundle'>
+      <p n='symbolicname' v='com.github.zhiyonglin.jira.project-permission-matrix'/>
+      <p n='presentationname' v='Jira Project Permission Matrix'/>
+      <p n='version' t='version' v='1.2.2'/>
+      <p n='manifestversion' v='2'/>
+    </capability>
+    <require name='package' filter='(&amp;(package=com.atlassian.crowd.embedded.api))' extend='false' multiple='false' optional='false'>Import package com.atlassian.crowd.embedded.api</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.jira.application))' extend='false' multiple='false' optional='false'>Import package com.atlassian.jira.application</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.jira.component))' extend='false' multiple='false' optional='false'>Import package com.atlassian.jira.component</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.jira.permission))' extend='false' multiple='false' optional='false'>Import package com.atlassian.jira.permission</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.jira.plugin.webfragment.conditions))' extend='false' multiple='false' optional='false'>Import package com.atlassian.jira.plugin.webfragment.conditions</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.jira.plugin.webfragment.model))' extend='false' multiple='false' optional='false'>Import package com.atlassian.jira.plugin.webfragment.model</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.jira.project))' extend='false' multiple='false' optional='false'>Import package com.atlassian.jira.project</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.jira.scheme))' extend='false' multiple='false' optional='false'>Import package com.atlassian.jira.scheme</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.jira.security))' extend='false' multiple='false' optional='false'>Import package com.atlassian.jira.security</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.jira.security.groups))' extend='false' multiple='false' optional='false'>Import package com.atlassian.jira.security.groups</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.jira.security.plugin))' extend='false' multiple='false' optional='false'>Import package com.atlassian.jira.security.plugin</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.jira.security.roles))' extend='false' multiple='false' optional='false'>Import package com.atlassian.jira.security.roles</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.jira.user))' extend='false' multiple='false' optional='false'>Import package com.atlassian.jira.user</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.jira.user.util))' extend='false' multiple='false' optional='false'>Import package com.atlassian.jira.user.util</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.jira.util))' extend='false' multiple='false' optional='false'>Import package com.atlassian.jira.util</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.plugin.webresource))' extend='false' multiple='false' optional='false'>Import package com.atlassian.plugin.webresource</require>
+    <require name='package' filter='(&amp;(package=javax.servlet.http))' extend='false' multiple='false' optional='false'>Import package javax.servlet.http</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.application.api))' extend='false' multiple='false' optional='false'>Import package com.atlassian.application.api</require>
+    <require name='package' filter='(&amp;(package=javax.servlet))' extend='false' multiple='false' optional='false'>Import package javax.servlet</require>
+  </resource>
+  <resource id='com.github.zhiyonglin.jira.project-permission-matrix/1.2.1' symbolicname='com.github.zhiyonglin.jira.project-permission-matrix' presentationname='Jira Project Permission Matrix' uri='project-permission-matrix-1.2.1.jar' version='1.2.1'>
+    <description>Displays project permission grants as a user/group matrix in project settings.</description>
+    <size>31973</size>
+    <capability name='bundle'>
+      <p n='symbolicname' v='com.github.zhiyonglin.jira.project-permission-matrix'/>
+      <p n='presentationname' v='Jira Project Permission Matrix'/>
+      <p n='version' t='version' v='1.2.1'/>
+      <p n='manifestversion' v='2'/>
+    </capability>
+    <require name='package' filter='(&amp;(package=com.atlassian.crowd.embedded.api))' extend='false' multiple='false' optional='false'>Import package com.atlassian.crowd.embedded.api</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.jira.application))' extend='false' multiple='false' optional='false'>Import package com.atlassian.jira.application</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.jira.component))' extend='false' multiple='false' optional='false'>Import package com.atlassian.jira.component</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.jira.permission))' extend='false' multiple='false' optional='false'>Import package com.atlassian.jira.permission</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.jira.plugin.webfragment.conditions))' extend='false' multiple='false' optional='false'>Import package com.atlassian.jira.plugin.webfragment.conditions</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.jira.plugin.webfragment.model))' extend='false' multiple='false' optional='false'>Import package com.atlassian.jira.plugin.webfragment.model</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.jira.project))' extend='false' multiple='false' optional='false'>Import package com.atlassian.jira.project</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.jira.scheme))' extend='false' multiple='false' optional='false'>Import package com.atlassian.jira.scheme</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.jira.security))' extend='false' multiple='false' optional='false'>Import package com.atlassian.jira.security</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.jira.security.groups))' extend='false' multiple='false' optional='false'>Import package com.atlassian.jira.security.groups</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.jira.security.plugin))' extend='false' multiple='false' optional='false'>Import package com.atlassian.jira.security.plugin</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.jira.security.roles))' extend='false' multiple='false' optional='false'>Import package com.atlassian.jira.security.roles</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.jira.user))' extend='false' multiple='false' optional='false'>Import package com.atlassian.jira.user</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.jira.user.util))' extend='false' multiple='false' optional='false'>Import package com.atlassian.jira.user.util</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.jira.util))' extend='false' multiple='false' optional='false'>Import package com.atlassian.jira.util</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.plugin.webresource))' extend='false' multiple='false' optional='false'>Import package com.atlassian.plugin.webresource</require>
+    <require name='package' filter='(&amp;(package=javax.servlet.http))' extend='false' multiple='false' optional='false'>Import package javax.servlet.http</require>
+    <require name='package' filter='(&amp;(package=com.atlassian.application.api))' extend='false' multiple='false' optional='false'>Import package com.atlassian.application.api</require>
+    <require name='package' filter='(&amp;(package=javax.servlet))' extend='false' multiple='false' optional='false'>Import package javax.servlet</require>
+  </resource>
+</repository>

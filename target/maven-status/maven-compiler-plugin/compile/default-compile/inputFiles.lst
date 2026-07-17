@@ -1,0 +1,4 @@
+/opt/copilot/jira-project-permission-matrix/src/main/java/com/github/zhiyonglin/jira/permissionmatrix/ProjectAdminCondition.java
+/opt/copilot/jira-project-permission-matrix/src/main/java/com/github/zhiyonglin/jira/permissionmatrix/PermissionMatrixService.java
+/opt/copilot/jira-project-permission-matrix/src/main/java/com/github/zhiyonglin/jira/permissionmatrix/ProjectPermissionMatrixServlet.java
+/opt/copilot/jira-project-permission-matrix/src/main/java/com/github/zhiyonglin/jira/permissionmatrix/PermissionMatrixModel.java

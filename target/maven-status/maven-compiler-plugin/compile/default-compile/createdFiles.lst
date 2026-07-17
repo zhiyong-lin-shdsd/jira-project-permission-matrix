@@ -1,0 +1,7 @@
+com/github/zhiyonglin/jira/permissionmatrix/ProjectPermissionMatrixServlet.class
+com/github/zhiyonglin/jira/permissionmatrix/PermissionMatrixModel$PermissionColumn.class
+com/github/zhiyonglin/jira/permissionmatrix/PermissionMatrixModel$PrincipalRow$Type.class
+com/github/zhiyonglin/jira/permissionmatrix/PermissionMatrixModel$PrincipalRow.class
+com/github/zhiyonglin/jira/permissionmatrix/PermissionMatrixService.class
+com/github/zhiyonglin/jira/permissionmatrix/ProjectAdminCondition.class
+com/github/zhiyonglin/jira/permissionmatrix/PermissionMatrixModel.class

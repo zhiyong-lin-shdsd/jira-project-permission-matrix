@@ -1,0 +1,26 @@
+Manifest-Version: 1.0
+Atlassian-Build-Date: 2026-07-17T16:44:16+0800
+Atlassian-Plugin-Key: com.github.zhiyonglin.jira.project-permission-matr
+ ix
+Bnd-LastModified: 1784277858549
+Build-Jdk-Spec: 17
+Bundle-Description: Displays project permission grants as a user/group m
+ atrix in project settings.
+Bundle-ManifestVersion: 2
+Bundle-Name: Jira Project Permission Matrix
+Bundle-SymbolicName: com.github.zhiyonglin.jira.project-permission-matri
+ x
+Bundle-Version: 1.2.2
+Created-By: Apache Maven Bundle Plugin 5.1.9
+Import-Package: com.atlassian.crowd.embedded.api,com.atlassian.jira.appl
+ ication,com.atlassian.jira.component,com.atlassian.jira.permission,com.
+ atlassian.jira.plugin.webfragment.conditions,com.atlassian.jira.plugin.
+ webfragment.model,com.atlassian.jira.project,com.atlassian.jira.scheme,
+ com.atlassian.jira.security,com.atlassian.jira.security.groups,com.atla
+ ssian.jira.security.plugin,com.atlassian.jira.security.roles,com.atlass
+ ian.jira.user,com.atlassian.jira.user.util,com.atlassian.jira.util,com.
+ atlassian.plugin.webresource,javax.servlet.http,com.atlassian.applicati
+ on.api,javax.servlet
+Originally-Created-By: Apache Maven Bundle Plugin 5.1.9
+Spring-Context: *
+Tool: Bnd-6.3.1.202206071316
